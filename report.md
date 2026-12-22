@@ -41,7 +41,6 @@ $$
 
 1 次元の LASSO の解はソフト閾値関数 $S_\lambda(y)=\mathrm{sign}(y)\max(|y|-\lambda,0)$ になる。
 
-![ソフト閾値関数（λ = 1）](figures/01_soft_threshold.png)
 多次元では、勾配で 1 歩進んでからソフト閾値で縮める反復（ISTA）で解く。
 
 $$

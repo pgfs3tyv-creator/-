@@ -1,0 +1,11 @@
+# 生成データ（make_convection_data.py で作り直せる）
+*.npz
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# OS
+.DS_Store
+Thumbs.db
